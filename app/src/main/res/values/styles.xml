@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="StudioTheme" parent="StudioThemeBase" />
+
+    <style name="StudioThemeBase" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F9FD</item>
+        <item name="android:navigationBarColor">#15213A</item>
+        <item name="android:windowBackground">#F7F9FD</item>
+        <item name="android:colorBackground">#F7F9FD</item>
+        <item name="android:colorBackgroundFloating">#FFFFFF</item>
+        <item name="android:colorAccent">#214DC8</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+    </style>
+
+    <style name="StudioThemeDark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#0E1423</item>
+        <item name="android:navigationBarColor">#0E1423</item>
+        <item name="android:windowBackground">#0E1423</item>
+        <item name="android:colorBackground">#0E1423</item>
+        <item name="android:colorBackgroundFloating">#171F32</item>
+        <item name="android:colorAccent">#9DB6FF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+    </style>
+</resources>

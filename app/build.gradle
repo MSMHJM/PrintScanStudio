@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application' version '9.0.0'
+}
+
+android {
+    namespace 'com.localprint.studio'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.localprint.studio'
+        minSdk 26
+        targetSdk 35
+        versionCode 18
+        versionName '2.0.5'
+
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.exifinterface:exifinterface:1.4.1'
+}

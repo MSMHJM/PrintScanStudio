@@ -1,0 +1,5 @@
+<resources>
+    <string name="printer_model_and_host">%1$s · %2$s</string>
+    <string name="printer_supply_percent">%1$d%%</string>
+    <string name="printer_waste_percent">已用 %1$.1f%% · 剩余 %2$.1f%%</string>
+</resources>
